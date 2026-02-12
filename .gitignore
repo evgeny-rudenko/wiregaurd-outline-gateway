@@ -1,0 +1,23 @@
+# Local environment
+.env
+
+# IDE / OS
+.idea/
+.DS_Store
+
+# Runtime-generated WireGuard configs and secrets
+wireguard-config/server/privatekey-server
+wireguard-config/server/publickey-server
+wireguard-config/peer*/privatekey-*
+wireguard-config/peer*/publickey-*
+wireguard-config/peer*/presharedkey-*
+wireguard-config/peer*/peer*.conf
+wireguard-config/peer*/peer*.png
+wireguard-config/wg_confs/*.conf
+
+# Outline / Shadowsocks secrets and generated config
+ss-config/sslocal.json
+
+# Logs (if created locally)
+*.log
+todo.md
