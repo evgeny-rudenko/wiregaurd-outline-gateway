@@ -68,6 +68,7 @@ cp .env.example .env
 ss://<base64(method:password)>@host:port/?outline=1
 ```
 Строка, которую вам предоставит 
+
 4. Сгенерируйте `ss-config/sslocal.json`:
 
 ```bash
@@ -80,6 +81,7 @@ ss://<base64(method:password)>@host:port/?outline=1
 docker compose up -d
 ```
 Первый запуск может занять несколько минут, так как Docker скачивает образы
+
 6. Проверьте, что сервисы в статусе `healthy`/`running`:
 
 ```bash
